@@ -1,0 +1,193 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* CONTAINER UTAMA CV */
+.cv-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    display: flex; /* Menggunakan Flexbox untuk tata letak 2 kolom */
+    min-height: 90vh;
+}
+
+/* KOLOM KIRI (SIDEBAR - Warna Aksen) */
+.sidebar {
+    flex: 1; /* Ambil 1 bagian ruang */
+    background-color: #007bff; /* Warna biru profesional */
+    color: white;
+    padding: 30px;
+}
+
+.sidebar h2 {
+    color: white;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+#profil img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 5px solid rgba(255, 255, 255, 0.3);
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+/* KOLOM KANAN (MAIN CONTENT) */
+.main-content {
+    flex: 2; /* Ambil 2 bagian ruang (lebih lebar) */
+    padding: 30px;
+}
+
+.main-content h1 {
+    font-size: 2.5em;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+.main-content h2 {
+    font-size: 1.5em;
+    color: #555;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.experience-item, .education-item {
+    margin-bottom: 20px;
+}
+
+.experience-item h3 {
+    color: #333;
+    font-size: 1.2em;
+}
+
+.experience-item p.date {
+    font-style: italic;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+/* KETERAMPILAN (SKILLS) - Progress Bar */
+.skill-bar {
+    background-color: #eee;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.skill-level {
+    height: 15px;
+    background-color: #28a745; /* Hijau untuk level skill */
+    text-align: right;
+    color: white;
+    font-size: 0.8em;
+    line-height: 15px;
+    padding-right: 5px;
+}
+
+/* DARK MODE STYLES */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .cv-container {
+    background: #1e1e1e;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .sidebar {
+    background-color: #2c2c2c;
+}
+
+body.dark-mode .sidebar h2 {
+    color: #ffffff;
+    border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+
+body.dark-mode .main-content h1,
+body.dark-mode .main-content h2 {
+    color: #ffffff;
+}
+
+body.dark-mode .main-content h2 {
+    border-bottom-color: #555;
+}
+
+body.dark-mode .experience-item h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .experience-item p.date {
+    color: #cccccc;
+}
+
+/* TOGGLE BUTTON STYLING */
+#theme-toggle {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+#theme-toggle:hover {
+    background-color: #0056b3;
+}
+
+body.dark-mode #theme-toggle {
+    background-color: #444;
+}
+
+body.dark-mode #theme-toggle:hover {
+    background-color: #666;
+}
+
+/* HIDDEN CLASS FOR DETAILS */
+.hidden {
+    display: none;
+}
+
+/* RESPONSIF UNTUK LAYAR KECIL (MOBILE) */
+@media (max-width: 768px) {
+    .cv-container {
+        flex-direction: column; /* Ubah ke tata letak satu kolom */
+        margin: 0;
+        box-shadow: none;
+    }
+
+    .sidebar {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}

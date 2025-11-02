@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Achmad Maulidi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cv-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <section id="profil">
+                <h2>Achmad Maulidi Afriyanto</h2>
+                <p>Web Developer Junior</p>
+            </section>
+
+            <section id="kontak">
+                <h2>Kontak</h2>
+                <ul>
+                    <li><strong>Email:</strong> achmad.maulidi@example.com</li>
+                    <li><strong>Telepon:</strong> +62 812-3456-7890</li>
+                    <li><strong>Alamat:</strong> Malang, Indonesia</li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <header>
+                <button id="theme-toggle">Toggle Dark Mode</button>
+            </header>
+
+            <section id="ringkasan">
+                <h2>Ringkasan</h2>
+                <p>Saya adalah seorang Web Developer Junior dengan passion dalam pengembangan aplikasi web modern. Memiliki pengalaman dalam HTML, CSS, JavaScript, dan framework seperti React. Saya senang belajar teknologi baru dan berkontribusi pada proyek open-source.</p>
+            </section>
+
+            <section id="pengalaman">
+                <h2>Pengalaman Kerja</h2>
+                <div class="experience-item">
+                    <h3>Web Developer Intern</h3>
+                    <p class="date">Januari 2023 - Juni 2023</p>
+                    <p>PT. Teknologi Maju, Jakarta</p>
+                    <ul>
+                        <li>Mengembangkan website perusahaan menggunakan HTML, CSS, dan JavaScript</li>
+                        <li>Berkolaborasi dengan tim untuk implementasi fitur baru</li>
+                        <li>Debugging dan optimasi performa website</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>Freelance Web Developer</h3>
+                    <p class="date">Juli 2023 - Sekarang</p>
+                    <p>Proyek Independen</p>
+                    <ul>
+                        <li>Membuat website e-commerce untuk klien kecil</li>
+                        <li>Menggunakan React untuk aplikasi web interaktif</li>
+                        <li>Integrasi dengan API backend</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="pendidikan">
+                <h2>Pendidikan</h2>
+                <div class="education-item">
+                    <h3>Sarjana Teknik Informatika</h3>
+                    <p class="date">2019 - 2023</p>
+                    <p>Universitas Muhammadiyah Malang, Jakarta</p>
+                    <p>IPK: 3.75/4.00</p>
+                </div>
+                <div class="education-item">
+                    <h3>SMA Negeri 1 Malang</h3>
+                    <p class="date">2016 - 2019</p>
+                    <p>Nilai rata-rata: 85</p>
+                </div>
+            </section>
+
+            <section id="proyek">
+                <h2>Proyek</h2>
+                <div class="experience-item">
+                    <h3>Website Portofolio Pribadi</h3>
+                    <p class="date">2023</p>
+                    <p>Website responsif menggunakan HTML, CSS, dan JavaScript</p>
+                    <button class="detail-toggle" data-target="proyek1-details">Lihat Detail</button>
+                    <div id="proyek1-details" class="hidden">
+                        <p>Proyek ini mencakup pembuatan website portofolio dengan animasi CSS dan interaktivitas JavaScript. Menggunakan Git untuk version control dan di-deploy ke GitHub Pages.</p>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <h3>Aplikasi To-Do List</h3>
+                    <p class="date">2023</p>
+                    <p>Aplikasi web sederhana menggunakan React dan local storage</p>
+                    <button class="detail-toggle" data-target="proyek2-details">Lihat Detail</button>
+                    <div id="proyek2-details" class="hidden">
+                        <p>Aplikasi ini memungkinkan pengguna untuk menambah, menghapus, dan menandai tugas sebagai selesai. Menggunakan state management React dan penyimpanan data di browser.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
